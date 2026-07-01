@@ -1,0 +1,168 @@
+canonical_identifier: bkk:krp/KR6k0249/X/v1
+canonical_location: https://kanripo.org/bkk/KR6k0249/X/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 授菩薩戒儀
+  identifiers:
+    krp: KR6k0249
+    cbeta: X59n1086
+    cbeta_old_id: X59n1086
+    authorityid: CA0003184
+    json_key: X1086
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X59/X59n1086.xml
+    old_id: X59n1086
+  edition:
+    short: X
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0249_000-X.yaml, hash: 'sha256:e7444f1e4bb6befe34626e1e0548140172202e85f3e9530d4db7cc32d8c624d4'}
+  - {seq: 1, filename: KR6k0249_001-X.yaml, hash: 'sha256:f86c012ac439f3c17e114407f9cb91ee209311812bf094844a40cf2ab6daf169'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6k0249_000-X.markers.yaml, hash: 'sha256:148c66006c4eae76a1c7565466e5c96a76ec1e9de8fae9cec4b45ff233aed245'}
+  - {seq: 1, role: markers, filename: assets/KR6k0249_001-X.markers.yaml, hash: 'sha256:0aad07771fab9992d412df6a8b445dca8c0bcf3ae8ebcd8d5cb79ba01923e851'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0249_X_001-juan-start
+    span:
+    - body
+    - 0
+    - 4045
+  label: 授菩薩戒儀
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0249_X_001-mulu-1
+    span:
+    - body
+    - 7
+    - 7
+  label: 目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0249_X_001-mulu-2
+    span:
+    - body
+    - 96
+    - 96
+  label: 第一開導
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0249_X_001-mulu-3
+    span:
+    - body
+    - 456
+    - 456
+  label: 第二三歸
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0249_X_001-mulu-4
+    span:
+    - body
+    - 575
+    - 575
+  label: 第三請師
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0249_X_001-mulu-5
+    span:
+    - body
+    - 889
+    - 889
+  label: 第四懺悔
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0249_X_001-mulu-6
+    span:
+    - body
+    - 1950
+    - 1950
+  label: 第五發心
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0249_X_001-mulu-7
+    span:
+    - body
+    - 2222
+    - 2222
+  label: 第六問遮
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0249_X_001-mulu-8
+    span:
+    - body
+    - 2503
+    - 2503
+  label: 第七正授戒
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0249_X_001-mulu-9
+    span:
+    - body
+    - 2846
+    - 2846
+  label: 第八證明
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0249_X_001-mulu-10
+    span:
+    - body
+    - 2947
+    - 2947
+  label: 第九現相受
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0249_X_001-mulu-11
+    span:
+    - body
+    - 3165
+    - 3165
+  label: 第十說相
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0249_X_001-mulu-12
+    span:
+    - body
+    - 3608
+    - 3608
+  label: 第十一廣願
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0249_X_001-mulu-13
+    span:
+    - body
+    - 3929
+    - 3929
+  label: 第十二教令持戒
+  type: mulu
+  level: 1
+hash: sha256:2d6bfa37d7ec9315767aa4a879b88eeb0aca44041379635b36b1fb88469d7785

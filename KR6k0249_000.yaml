@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6k0249/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 授菩薩戒儀
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X59/X59n1086.xml
+    old_id: X59n1086
+hash: sha256:e7444f1e4bb6befe34626e1e0548140172202e85f3e9530d4db7cc32d8c624d4

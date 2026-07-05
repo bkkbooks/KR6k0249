@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6k0249_000.yaml, hash: 'sha256:e7444f1e4bb6befe34626e1e0548140172202e85f3e9530d4db7cc32d8c624d4'}
-  - {seq: 1, filename: KR6k0249_001.yaml, hash: 'sha256:269592ba49bb3e3280aa7b4c79acb0d5b5085c6450bf92fb17c68286e90a8a0a'}
+  - {seq: 1, filename: KR6k0249_001.yaml, hash: 'sha256:f86c012ac439f3c17e114407f9cb91ee209311812bf094844a40cf2ab6daf169'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6k0249_001.markers.yaml, hash: 'sha256:9f42273eeba66475567f154bd7904a0d3cebf90d2ce954f419345e1c3672131d'}
+  - {seq: 0, role: markers, filename: assets/KR6k0249_000.markers.yaml, hash: 'sha256:ca74ad29dc619f32bcfd39658ada88be259c1e2d49c73c7a5fc626f6c04a379d'}
+  - {seq: 1, role: markers, filename: assets/KR6k0249_001.markers.yaml, hash: 'sha256:ef0913cd50aff85f58880b4f6f2e155aa5810918c8eb9a17e9b697dbde52e4a4'}
 table_of_contents:
 - ref:
     seq: 1
@@ -166,7 +167,4 @@ table_of_contents:
   label: 第十二教令持戒
   type: mulu
   level: 1
-hash: sha256:269251fd32c2aa015396e4067f7726226e7373281e4a0f58c2c327058e0c1474
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:8a487f4c8c773e0127f329ecf4e1e7ec696d98c765b85524392e5fd48e83c05a
